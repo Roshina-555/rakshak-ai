@@ -1,4 +1,4 @@
-<h1 align="center">🛡 RAKSHAK AI</h1>
+<h1 align="center"> RAKSHAK AI</h1>
 <h3 align="center">AI-Powered Digital Public Safety Intelligence Platform</h3>
 
 <p align="center">
@@ -16,16 +16,16 @@
 
 ---
 
-## 🎯 Project Overview
+##  Project Overview
 
 RAKSHAK AI is a government-scale, production-ready public safety intelligence platform . It combines Artificial Intelligence, Computer Vision, NLP, Speech Processing, Graph Intelligence, and Geospatial Analytics into one unified platform for citizens and law enforcement.
 
-### 🏛 Authorized Organizations
+###  Authorized Organizations
 `MHA` · `CERT-In` · `RBI` · `NCRP` · `CyberDost` · `Indian Law Enforcement`
 
 ---
 
-## ✨ Features — 8 Integrated Modules
+##  Features — 8 Integrated Modules
 
 | # | Module | Technology | Route |
 |---|--------|-----------|-------|
@@ -40,7 +40,7 @@ RAKSHAK AI is a government-scale, production-ready public safety intelligence pl
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **Next.js 16** + TypeScript + React 19
@@ -65,7 +65,7 @@ RAKSHAK AI is a government-scale, production-ready public safety intelligence pl
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js 18+ and npm
@@ -104,7 +104,7 @@ docker-compose up -d
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 rakshak-ai/
@@ -158,7 +158,7 @@ rakshak-ai/
 
 ---
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 Copy `.env.example` to `.env` and fill in:
 
@@ -186,7 +186,7 @@ CHROMA_PORT=8001
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Frontend
@@ -200,7 +200,7 @@ pytest tests/ -v
 
 ---
 
-## 🐳 Docker Deployment
+##  Docker Deployment
 
 ```bash
 # Build and start all services
@@ -217,7 +217,7 @@ docker-compose up -d --build
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -237,7 +237,7 @@ Full API docs: `/docs` (Swagger UI)
 
 ---
 
-## 🤖 AI Pipeline
+##  AI Pipeline
 
 ```
 User Input
@@ -269,7 +269,7 @@ Structured Response with Confidence Score
 
 ---
 
-## 🔒 Security
+##  Security
 
 - JWT authentication with RBAC (Citizen / Police / Admin)
 - Rate limiting on all endpoints
@@ -283,7 +283,7 @@ Structured Response with Confidence Score
 
 ---
 
-## 🌐 Target Users
+##  Target Users
 
 1. **Citizens** — Scam detection, AI legal guidance
 2. **Police Officers** — Investigation dashboard, case management
@@ -295,16 +295,16 @@ Structured Response with Confidence Score
 
 ---
 
-## 📊 Key Statistics (Platform Demo)
+##  Key Statistics (Platform Demo)
 
-- 🔍 **2.4M+** Fraud cases analyzed
-- 🕸 **18,600+** Scam networks detected  
-- 🛡 **9.7M+** Citizens protected
-- 🔔 **1.2M+** Real-time alerts sent
+-  **2.4M+** Fraud cases analyzed
+-  **18,600+** Scam networks detected  
+-  **9.7M+** Citizens protected
+-  **1.2M+** Real-time alerts sent
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines.
 
@@ -315,13 +315,13 @@ See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines.
 
 ---
 
-## 📜 License
+##  License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 📞 Contact
+##  Contact
 
 **Maintainer:** Aashish Gautam  
 **Email:** Aashish1675kumar@gmail.com  
@@ -329,5 +329,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-<p align="center">Built with ❤️ for <strong>Smart India Hackathon 2024</strong></p>
+
 <p align="center">Protecting India's digital citizens with the power of AI</p>
