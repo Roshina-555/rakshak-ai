@@ -18,7 +18,7 @@
 
 ## 🎯 Project Overview
 
-RAKSHAK AI is a government-scale, production-ready public safety intelligence platform built for the **Smart India Hackathon (SIH) 2024**. It combines Artificial Intelligence, Computer Vision, NLP, Speech Processing, Graph Intelligence, and Geospatial Analytics into one unified platform for citizens and law enforcement.
+RAKSHAK AI is a government-scale, production-ready public safety intelligence platform . It combines Artificial Intelligence, Computer Vision, NLP, Speech Processing, Graph Intelligence, and Geospatial Analytics into one unified platform for citizens and law enforcement.
 
 ### 🏛 Authorized Organizations
 `MHA` · `CERT-In` · `RBI` · `NCRP` · `CyberDost` · `Indian Law Enforcement`
