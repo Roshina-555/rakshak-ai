@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Neo4j-Graph-blue?logo=neo4j" />
   <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript" />
   <img src="https://img.shields.io/badge/License-MIT-yellow" />
-  <img src="https://img.shields.io/badge/SIH-2024-orange" />
+  
 </p>
 
 <p align="center">
